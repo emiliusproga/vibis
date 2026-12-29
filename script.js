@@ -192,22 +192,38 @@ document.addEventListener("DOMContentLoaded", () => {
         document.body.classList.add("dark-mode");
     }
 
+    const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+function updateThemeIcon() {
     if (themeButton) {
-        themeButton.addEventListener("click", () => {
-            document.body.classList.toggle("dark-mode");
-
-            const isDark = document.body.classList.contains(
-                "dark-mode"
-            );
-
-            localStorage.setItem(
-                "theme",
-                isDark ? "dark" : "light"
-            );
-
-            themeButton.textContent = isDark ? "☀️" : "🌙";
-        });
+        themeButton.textContent =
+            document.body.classList.contains("dark-mode")
+            ? "☀️"
+            : "🌙";
     }
+}
+
+if (themeButton) {
+    themeButton.addEventListener("click", () => {
+        document.body.classList.toggle("dark-mode");
+
+        const isDark =
+            document.body.classList.contains("dark-mode");
+
+        localStorage.setItem(
+            "theme",
+            isDark ? "dark" : "light"
+        );
+
+        updateThemeIcon();
+    });
+}
+
+updateThemeIcon();
 
     renderBooks();
 });
