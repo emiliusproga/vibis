@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const genreFilter = document.getElementById("genreFilter");
     const bookList = document.getElementById("bookList");
     const favoritesButton = document.getElementById("favoritesButton");
-    const themeButton = document.getElementById("themeButton");
+    const themeButton = document.getElementById("theme");
 
     let showFavorites = false;
 
