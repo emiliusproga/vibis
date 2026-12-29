@@ -1,8 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const searchInput = document.getElementById("searchInput");
-    const genreFilter = document.getElementById("genreFilter");
-    const bookList = document.getElementById("bookList");
-    const favoritesButton = document.getElementById("favoritesButton");
+    const searchInput = document.getElementById("search");
+    const genreFilter = null;
+    const bookList = document.getElementById("books");
+    const favoritesButton = document.querySelector('[data-view="favorites"]');
     const themeButton = document.getElementById("theme");
 
     let showFavorites = false;
@@ -184,12 +184,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
             renderBooks();
         });
-    }
-
-    const savedTheme = localStorage.getItem("theme");
-
-    if (savedTheme === "dark") {
-        document.body.classList.add("dark-mode");
     }
 
     const savedTheme = localStorage.getItem("theme");
