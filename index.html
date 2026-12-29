@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Vibis Books — личная книжная коллекция.">
+  <title>Vibis Books — книжная коллекция</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="./index.html"><span class="brand-icon" aria-hidden="true">▥</span> Vibis<span>Books</span></a>
+    <nav aria-label="Главное меню">
+      <button class="nav-link active" data-view="all" aria-pressed="true">Каталог</button>
+      <button class="nav-link" data-view="favorites" aria-pressed="false">Избранное <span id="favorite-count"></span></button>
+    </nav>
+    <button id="theme" class="icon-button" type="button" aria-label="Переключить тему" title="Переключить тему">☾</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div><p class="eyebrow">VIBIS BOOKS</p><h1>Мир начинается<br>с новой страницы.</h1><p>Открой для себя истории, которые хочется читать снова.</p><a href="#catalog" class="primary">Смотреть каталог <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="hero-book rear"></div><div class="hero-book front"><span>VIBIS BOOKS</span><span class="hero-title">Истории<br>на всю<br>жизнь.</span><span class="hero-star">✳</span><span>КНИЖНАЯ КОЛЛЕКЦИЯ</span></div></div>
+    </section>
+    <section id="catalog" aria-label="Каталог книг">
+      <div class="section-head"><div><h2 id="catalog-title">Каталог книг</h2><p id="result-count" role="status"></p></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Название или автор" aria-label="Поиск по названию или автору"></label></div>
+      <div class="filters" id="filters" aria-label="Фильтры по жанрам"></div>
+      <div id="books" class="book-grid"></div>
+      <div id="empty" class="empty" hidden><h3>Книги не найдены</h3><p id="empty-message"></p><button id="reset" class="primary" type="button">Показать все книги</button></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> Vibis Books</span><span>Место для любимых историй</span></footer>
+  <dialog id="details"><div id="dialog-content"></div><button class="close icon-button" id="close-dialog" aria-label="Закрыть">×</button></dialog>
+</body>
+</html>
