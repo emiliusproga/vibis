@@ -4,3 +4,44 @@
 @media(max-width:900px){.book-grid{grid-template-columns:repeat(3,minmax(0,1fr))}footer{margin:0 34px}}
 @media(max-width:650px){.header{padding:16px;gap:12px;flex-wrap:wrap}.brand{font-size:21px}.header nav{order:3;width:100%;gap:20px}.header .icon-button{margin-left:auto}main{padding:0 16px 40px}.hero{padding:30px 24px;grid-template-columns:1fr;gap:10px}.hero-art{height:215px}.hero-book{width:142px;height:190px}.hero-title{font-size:25px}.hero-star{font-size:26px}.section-head{align-items:start;flex-direction:column;gap:12px;margin-top:28px}.search{width:100%;min-width:0}.book-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book-visual{height:195px}.cover{width:105px;height:155px;padding:13px 10px}.cover-title{font-size:17px}.book-info{padding:12px}.title-button{font-size:16px}footer{margin:0 16px;flex-wrap:wrap;gap:8px}.dialog-grid{grid-template-columns:1fr}.dialog-grid .cover{margin:0 auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+
+/* DARK THEME */
+
+body {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+body.dark-mode header,
+body.dark-mode nav,
+body.dark-mode footer {
+    background-color: #1e1e1e;
+    color: #ffffff;
+}
+
+body.dark-mode .book-card {
+    background-color: #242424;
+    color: #ffffff;
+    border: 1px solid #383838;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+    background-color: #292929;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+
+body.dark-mode button {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+body.dark-mode a {
+    color: #a78bfa;
+}
