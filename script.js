@@ -117,7 +117,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
         bookList.innerHTML = filteredBooks.map(book => `
             <div class="book-card">
-                <div class="book-cover">📚</div>
+            
+                <div class="book-cover">
+                    ${book.cover
+                        ? `<img src="${escapeHTML(book.cover)}"
+                                alt="${escapeHTML(book.title)}"
+                                loading="lazy">`
+                        : "📚"}
+                </div>
 
                 <h3>${escapeHTML(book.title)}</h3>
 
