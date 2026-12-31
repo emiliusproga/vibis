@@ -36,14 +36,14 @@ body.dark-mode .book-cover {
 
 .book-cover {
     width: 100%;
-    height: 280px;
+    aspect-ratio: 2 / 3;
+    height: auto;
+    overflow: hidden;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    overflow: hidden;
-    border-radius: 12px;
     background: #f5f2ec;
-    font-size: 65px;
 }
 
 .book-cover img {
@@ -51,7 +51,6 @@ body.dark-mode .book-cover {
     height: 100%;
     object-fit: contain;
     display: block;
-    transition: transform 0.3s ease;
 }
 
 .book-cover img:hover {
