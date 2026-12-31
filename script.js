@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const books = [
         {
             id: 1,
-            title: "Atomic Habits",
+            title: "Атомные привычки",
             author: "James Clear",
             genre: "Self-development",
             description: "An easy and proven way to build good habits.",
