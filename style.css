@@ -43,7 +43,7 @@ body.dark-mode .book-cover {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #f5f2ec;
+    background-color: #ffffff;
 }
 
 .book-cover img {
