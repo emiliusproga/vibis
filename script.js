@@ -58,7 +58,7 @@ document.addEventListener("DOMContentLoaded", () => {
             author: "Robert Greene",
             genre: "Psychology",
             description: "Lessons about power, strategy and human behavior.",
-            cover: "./covers/48 законов власти.jpg"
+            cover: "./covers/48_laws_of_power.jpg"
         },
         {
             id: 6,
