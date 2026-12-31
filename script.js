@@ -54,10 +54,11 @@ document.addEventListener("DOMContentLoaded", () => {
         },
         {
             id: 5,
-            title: "The 48 Laws of Power",
+            title: "48 законов власти",
             author: "Robert Greene",
             genre: "Psychology",
-            description: "Lessons about power, strategy and human behavior."
+            description: "Lessons about power, strategy and human behavior.",
+            cover: "./covers/48 законов власти.jpg"
         },
         {
             id: 6,
