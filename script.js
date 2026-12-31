@@ -7,9 +7,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     let showFavorites = false;
 
-    let favorites = JSON.parse(
-        localStorage.getItem("favorites") || "[]"
-    );
+    let favorites = [];
+
+    try {
+        const savedFavorites = JSON.parse(
+            localStorage.getItem("favorites") || "[]"
+        );
+    
+        if (Array.isArray(savedFavorites)) {
+            favorites = savedFavorites;
+        }
+    } catch (error) {
+        localStorage.removeItem("favorites");
+        console.warn("Favorites reset:", error);
+    }
 
     const books = [
         {
