@@ -30,6 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
             genre: "Self-development",
             description: "An easy and proven way to build good habits.",
             cover: "./covers/Атомные привычки.jpg"
+            file: "./books/atlas_shrugged.epub"
         },
         {
             id: 2,
@@ -145,6 +146,20 @@ document.addEventListener("DOMContentLoaded", () => {
                 <p>${escapeHTML(book.genre)}</p>
 
                 <p>${escapeHTML(book.description)}</p>
+                ${book.file ? `
+                    <a
+                        class="download-btn"
+                        href="${escapeHTML(book.file)}"
+                        download
+                    >
+                        <span>Скачать</span>
+                        <span>↓</span>
+                    </a>
+                ` : `
+                    <span class="download-btn disabled">
+                        Скоро появится
+                    </span>
+                `}
 
                 <button
                     class="favorite-btn"
