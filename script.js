@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Atomic Habits",
             author: "James Clear",
             genre: "Self-development",
-            description: "An easy and proven way to build good habits."
+            description: "An easy and proven way to build good habits.",
             cover: "./covers/Атомные привычки.jpg"
         },
         {
