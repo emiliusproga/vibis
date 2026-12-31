@@ -102,3 +102,34 @@ body.dark-mode .book-cover {
     transform: scale(1.2);
 }
 
+.download-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background: #315b49;
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.download-btn:hover {
+    background: #234536;
+    transform: translateY(-2px);
+}
+
+.download-btn.disabled {
+    background: var(--line);
+    color: var(--muted);
+    justify-content: center;
+    cursor: default;
+}
+
+body.dark-mode .download-btn:not(.disabled) {
+    color: #ffffff;
+}
+
