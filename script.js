@@ -25,63 +25,75 @@ document.addEventListener("DOMContentLoaded", () => {
     const books = [
         {
             id: 1,
-            title: "Атомные привычки",
-            author: "James Clear",
-            genre: "Self-development",
-            description: "An easy and proven way to build good habits.",
-            cover: "./covers/Атомные привычки.jpg",
-            file: "./books/atlas_shrugged.epub"
+            title: "Закон успеха",
+            author: "Наполеон Хилл",
+            genre: "Саморазвитие",
+            description: "Принципы достижения успеха, развития целеустремлённости и личной эффективности.",
+            cover: "./covers/Закон_Успеха_Наполеон_Хилл.jpg",
+            file: "./books/Закон_Успеха_Наполеон_Хилл.epub"
         },
         {
             id: 2,
-            title: "The Psychology of Money",
-            author: "Morgan Housel",
-            genre: "Finance",
-            description: "Timeless lessons on wealth, greed and happiness."
+            title: "Самый богатый человек в Вавилоне",
+            author: "Джордж Клейсон",
+            genre: "Финансы",
+            description: "Притчи о накоплении денег, разумных инвестициях и финансовой независимости.",
+            cover: "./covers/Самый_Богатый_Человек_В_Вавилоне.jpg",
+            file: "./books/Самый_Богатый_Человек_В_Вавилоне.epub"
         },
         {
             id: 3,
-            title: "Deep Work",
-            author: "Cal Newport",
-            genre: "Productivity",
-            description: "Rules for focused success in a distracted world."
+            title: "Алхимик",
+            author: "Пауло Коэльо",
+            genre: "Художественная литература",
+            description: "История юного пастуха, который отправляется на поиски сокровища и своего предназначения.",
+            cover: "./covers/Алхимик.jpg",
+            file: "./books/Алхимик.epub"
         },
         {
             id: 4,
-            title: "Rich Dad Poor Dad",
-            author: "Robert Kiyosaki",
-            genre: "Finance",
-            description: "What the rich teach their kids about money."
+            title: "Богатый папа, Бедный папа",
+            author: "Роберт Кийосаки",
+            genre: "Финансы",
+            description: "Книга о финансовой грамотности, активах, пассивах и отношении к деньгам.",
+            cover: "./covers/Богатый_Папа_Бедный_Папа.jpg",
+            file: "./books/Богатый_Папа_Бедный_Папа.epub"
         },
         {
             id: 5,
-            title: "48 законов власти",
-            author: "Robert Greene",
-            genre: "Psychology",
-            description: "Lessons about power, strategy and human behavior.",
-            file: "./books/Искусство_любить.epub",
-            cover: "./covers/48_laws_of_power.jpg"
+            title: "Кафе на краю Земли",
+            author: "Джон Стрелеки",
+            genre: "Саморазвитие",
+            description: "Философская притча о смысле жизни, личных ценностях и поиске своего пути.",
+            cover: "./covers/Кафе_На_Краю_Земли.jpg",
+            file: "./books/Кафе_На_Краю_Земли.epub"
         },
         {
             id: 6,
-            title: "Can't Hurt Me",
-            author: "David Goggins",
-            genre: "Motivation",
-            description: "Master your mind and overcome difficult challenges."
+            title: "Как завоевывать друзей",
+            author: "Дейл Карнеги",
+            genre: "Психология",
+            description: "Практические советы по общению, установлению доверия и построению отношений.",
+            cover: "./covers/Как_Завоёвывать_Друзей.jpg",
+            file: "./books/Как_Завоёвывать_Друзей.epub"
         },
         {
             id: 7,
-            title: "The Alchemist",
-            author: "Paulo Coelho",
-            genre: "Fiction",
-            description: "A story about following your dreams."
+            title: "Клуб 5 часов утра",
+            author: "Робин Шарма",
+            genre: "Саморазвитие",
+            description: "История о силе утренних привычек, дисциплине и управлении временем.",
+            cover: "./covers/Клуб_5_Часов_Утра.jpg",
+            file: "./books/Клуб_5_Часов_Утра.epub"
         },
         {
             id: 8,
-            title: "Think and Grow Rich",
-            author: "Napoleon Hill",
-            genre: "Business",
-            description: "Ideas about success, ambition and achievement."
+            title: "Магия утра",
+            author: "Хэл Элрод",
+            genre: "Саморазвитие",
+            description: "Метод утренних практик для повышения энергии, концентрации и развития полезных привычек.",
+            cover: "./covers/Магия_Утра.jpg",
+            file: "./books/Магия_Утра.epub"
         }
     ];
 
